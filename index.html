@@ -101,6 +101,13 @@ a.revision .go{background:var(--purple); box-shadow:0 4px 0 var(--purple-d)}
 }
 .foot b{color:var(--purple-d)}
 </style>
+<script>
+/* Old saved links look like .../primary6-exam-models/#m=7 - send them to the exam page. */
+(function(){
+  var h = location.hash || "";
+  if (/^#m=\d+/.test(h)) { location.replace("https://mr-mohammed-gamal-models.github.io/primary6-exam-models/exams.html" + h); }
+})();
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -116,14 +123,14 @@ a.revision .go{background:var(--purple); box-shadow:0 4px 0 var(--purple-d)}
 
   <div class="choices">
 
-    <a class="card exams" href="https://mr-mohammed-gamal-models.github.io/primary6-exam-models/">
+    <a class="card exams" href="https://mr-mohammed-gamal-models.github.io/primary6-exam-models/exams.html">
       <div class="ico">📝</div>
       <h2>Exams</h2>
       <p>50 full exam models. Do a whole paper and see your marks at the end.</p>
       <span class="go">Start an exam →</span>
     </a>
 
-    <a class="card revision" href="revision.html">
+    <a class="card revision" href="https://mr-mohammed-gamal-models.github.io/primary6/revision.html">
       <div class="ico">📚</div>
       <h2>Revision</h2>
       <p>6 units, quick quizzes, listening, writing and a certificate with your name.</p>
